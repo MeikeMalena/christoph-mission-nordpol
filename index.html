@@ -112,7 +112,7 @@ h2{font-family:'Fredoka';font-weight:600;font-size:calc(var(--u)*13);margin:0 0 
 /* results */
 #r-score{font-family:'Fredoka';font-weight:600;font-size:calc(var(--u)*30);line-height:1;margin:calc(var(--u)*2) 0 calc(var(--u)*3);background:linear-gradient(180deg,#fff,#ffd76a);-webkit-background-clip:text;background-clip:text;color:transparent}
 #r-chal{background:linear-gradient(90deg,#ffd76a,#ffb84d);color:#3a2400;border-radius:999px;padding:calc(var(--u)*2.5) calc(var(--u)*8);margin:calc(var(--u)*4) 0;display:none;font-weight:800}
-#name{font-family:'Nunito';font-weight:800;font-size:calc(var(--u)*8.4);padding:calc(var(--u)*4) calc(var(--u)*9);width:calc(var(--u)*130);border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(255,255,255,.1);color:#fff;margin:calc(var(--u)*6) 0 calc(var(--u)*3);text-align:center;outline:none}
+#name{font-family:'Nunito';font-weight:800;font-size:calc(var(--u)*8.4);padding:calc(var(--u)*4) calc(var(--u)*9);width:calc(var(--u)*200);border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(255,255,255,.1);color:#fff;margin:calc(var(--u)*3) 0 calc(var(--u)*3);text-align:center;outline:none}
 #name:focus{border-color:#ffd76a}
 #share-out{display:none;width:100%;height:calc(var(--u)*34);font-family:'Nunito';font-size:calc(var(--u)*6.5);margin-top:calc(var(--u)*3);border-radius:calc(var(--u)*5)}
 #r-msg{color:#7dffb0;min-height:calc(var(--u)*9);font-size:calc(var(--u)*6.8)}
@@ -188,6 +188,7 @@ h2{font-family:'Fredoka';font-weight:600;font-size:calc(var(--u)*13);margin:0 0 
   <div class="screen" id="s-results"><div class="panel">
     <h2 data-t="results_title"></h2>
     <div id="r-score"></div><div id="r-note" class="small"></div><div id="r-stats" class="small"></div><div id="r-chal"></div>
+    <div class="small" data-t="share_hint" style="margin-top:calc(var(--u)*6)"></div>
     <div><input id="name" maxlength="24" autocomplete="off"></div>
     <div><button class="btn" id="r-share" data-t="share_btn"></button><button class="btn alt" id="r-mail" data-t="mail_btn"></button></div>
     <div id="r-msg"></div><textarea id="share-out" readonly></textarea>
@@ -464,8 +465,9 @@ de: {
   results_newbest: 'Neue Bestleistung!',
   results_beat: 'Du hast {n} geschlagen ({s})!',
   results_lost: '{n} liegt noch vorn ({s}). Revanche?',
-  name_ph: 'Dein Name',
-  name_need: 'Bitte trag kurz deinen Namen ein.',
+  name_ph: 'Dein Name für den Herausforderungs-Link',
+  share_hint: 'Kollegen herausfordern: Name eingeben, Link kopieren und per Teams oder Mail verschicken.',
+  name_need: 'Bitte trag kurz deinen Namen ein – er erscheint im Herausforderungs-Link.',
   share_btn: 'Kollegen herausfordern',
   mail_btn: 'Per E-Mail',
   copied: 'Link kopiert! Einfach in Teams oder per Mail an Kollegen schicken.',
@@ -570,8 +572,9 @@ en: {
   results_newbest: 'New personal best!',
   results_beat: 'You beat {n} ({s})!',
   results_lost: '{n} is still ahead ({s}). Rematch?',
-  name_ph: 'Your name',
-  name_need: 'Please enter your name first.',
+  name_ph: 'Your name for the challenge link',
+  share_hint: 'Challenge colleagues: enter your name, copy the link and send it via Teams or e-mail.',
+  name_need: 'Please enter your name first – it appears in the challenge link.',
   share_btn: 'Challenge colleagues',
   mail_btn: 'By e-mail',
   copied: 'Link copied! Just send it to colleagues via Teams or e-mail.',
