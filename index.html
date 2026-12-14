@@ -281,7 +281,7 @@ function drawChristoph(c, x, y, o) {
 }
 
 /* ---------- Meike: long dark-brown wavy hair, sage blazer ---------- */
-const MK_TALL_S = 1.12, MK_TALL_LEG = 11.2;
+const MK_TALL_S = 1.12, MK_TALL_LEG = 10.13;
 function drawMeike(c, x, y, o) {
   o = o || {}; c.save(); c.translate(x, y); if (o.s) c.scale(o.s, o.s); if (o.lean) c.rotate(o.lean);
   const EL = o.tall ? MK_TALL_LEG : 0; if (o.tall) c.scale(MK_TALL_S, MK_TALL_S);
@@ -1517,13 +1517,13 @@ function drawHug() {
   drawChristoph(ctx, cx, GROUND, { s: k, hugArm: hug, lean: hug ? 0.03 : 0 });
   const local = (fn) => { ctx.save(); ctx.translate(cx, GROUND); ctx.scale(k, k); ctx.rotate(0.03); fn(); ctx.restore(); };
   if (hug) local(() => { // his arm reaches behind her shoulders
-    ctx.fillStyle = '#e3e8ef'; ctx.save(); ctx.translate(5.9, -47); ctx.rotate(-1.822); rrect(ctx, -1.6, -1.6, 3.2, 15.6, 1.6); ctx.fill(); ctx.restore(); });
+    ctx.fillStyle = '#e3e8ef'; ctx.save(); ctx.translate(5.9, -47); ctx.rotate(-1.715); rrect(ctx, -1.6, -1.6, 3.2, 14.6, 1.6); ctx.fill(); ctx.restore(); });
   drawMeike(ctx, mx, GROUND, { s: k, tall: true, moving, walk: t * 9, hugArm: hug, lean: hug ? -0.035 : 0 });
   if (hug) local(() => {
-    ctx.fillStyle = '#ffffff'; rrect(ctx, 17.2, -51.4, 2.6, 1.6, 0.6); ctx.fill();   // his cuff + hand on her far shoulder
-    ctx.fillStyle = SKIN; ell(ctx, 19.6, -50.2, 1.9, 1.6); ctx.fill();
-    ctx.fillStyle = '#8e9b7b'; rrect(ctx, -6.4, -43.2, 2.2, 2.4, 0.8); ctx.fill(); // her sleeve tip + hand at his far side
-    ctx.fillStyle = SKIN; ell(ctx, -6.2, -40.6, 1.6, 1.7); ctx.fill();
+    ctx.fillStyle = '#ffffff'; rrect(ctx, 17.2, -50.2, 2.6, 1.6, 0.6); ctx.fill();   // his cuff + hand on her far shoulder
+    ctx.fillStyle = SKIN; ell(ctx, 19.6, -49.0, 1.9, 1.6); ctx.fill();
+    ctx.fillStyle = '#8e9b7b'; rrect(ctx, -6.4, -42.0, 2.2, 2.4, 0.8); ctx.fill(); // her sleeve tip + hand at his far side
+    ctx.fillStyle = SKIN; ell(ctx, -6.2, -39.4, 1.6, 1.7); ctx.fill();
   });
   const head = GROUND - CH_HEIGHT * k - 4;
   if (t >= T1 && t < T2) bubble(lines[0][1], mx, head, mx);
